@@ -290,7 +290,7 @@ export const PROJECTS = [
     subtitle: "Merchant Onboarding · Fintech",
     role: "Full-Stack Developer",
     period: "Sep 2026 — Present",
-    image: "/projects/masterpe.png", // [PLACEHOLDER] gradient fallback until a screenshot is added
+    image: "/projects/masterpe.png",
     tech: ["React", "Node.js", "Express", "MySQL", "JWT", "RBAC"],
     description:
       "Merchant onboarding platform with KYC verification — Aadhaar and PAN document upload, onboarding status tracking and an admin panel to review and approve merchants.",
