@@ -134,7 +134,7 @@ export function Hero() {
             className="mt-8 flex flex-wrap items-center gap-4"
           >
             <Magnetic>
-              <a href={SITE.resumePath} download>
+              <a href={SITE.resumePath} download="Vivek_Mishra_Full_Stack_Developer.pdf">
                 <Button size="lg">
                   <Download size={16} /> Download resume
                 </Button>

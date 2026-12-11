@@ -476,12 +476,11 @@ export const SERVICES = [
 ];
 
 export const CERTIFICATIONS = [
-  { title: "Namaste React", issuer: "NamasteDev.com (Akshay Saini)", year: "2026" },
-  { title: "JavaScript (Intermediate)", issuer: "HackerRank", year: "—" },
-  { title: "JavaScript (Basic)", issuer: "HackerRank", year: "—" },
-  { title: "Dive in and Learn React.js from Scratch", issuer: "Udemy", year: "—" },
-  { title: "Learning Docker", issuer: "LinkedIn Learning", year: "2026" },
-  { title: "Node.js (Basic)", issuer: "HackerRank", year: "2025" },
+  { title: "Namaste React", issuer: "NamasteDev.com (Akshay Saini)", year: "2026", id: "D91B89D53552B37FCD4C65FA1D5" },
+  { title: "Learning Docker", issuer: "LinkedIn Learning", year: "2026", id: "" },
+  { title: "Node.js (Basic)", issuer: "HackerRank", year: "2025", id: "B833E9840D80" },
+  { title: "JavaScript (Intermediate)", issuer: "HackerRank", year: "—", id: "8DD2E6DC8B57" },
+  { title: "JavaScript (Basic)", issuer: "HackerRank", year: "—", id: "" },
 ];
 
 export const EDUCATION = [

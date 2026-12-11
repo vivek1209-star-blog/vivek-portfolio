@@ -22,6 +22,9 @@ export function Certifications() {
                     {cert.issuer}
                     {cert.year !== "—" && <span className="text-secondary"> · {cert.year}</span>}
                   </p>
+                  {cert.id && (
+                    <p className="mt-2 break-all font-mono text-[11px] text-muted/80">ID: {cert.id}</p>
+                  )}
                 </div>
               </div>
             </Reveal>
