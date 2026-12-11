@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   },
   description: SITE.tagline,
   keywords: [
-    "Vivek Mishra", "Full-Stack Developer", "MERN Developer", "React Developer Mumbai", "React Native Developer", "Angular", "Node.js Developer",
-    "Node.js Developer", "Fintech Developer", "BBPS", "Payment Gateway Integration",
+    "Vivek Mishra", "Full-Stack Developer", "MERN Developer", "Node.js Developer Mumbai", "Express.js Developer", "React Developer Mumbai",
+    "React Native Developer", "Fintech Developer", "BBPS", "Payment Gateway Integration",
     "react-bulk-excel-import",
   ],
   authors: [{ name: SITE.name, url: SITE.url }],
@@ -30,7 +30,6 @@ export const metadata: Metadata = {
     title: `${SITE.name} — ${SITE.title}`,
     description: SITE.tagline,
     siteName: SITE.name,
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: SITE.name }], // [PLACEHOLDER] add public/og.png
   },
   twitter: {
     card: "summary_large_image",
@@ -54,7 +53,7 @@ const jsonLd = {
     "https://www.linkedin.com/in/vivek-mishra-19941b113",
     "https://medium.com/@mishra.vivek9612",
   ],
-  knowsAbout: ["React", "Node.js", "TypeScript", "MySQL", "MongoDB", "Payment Systems", "BBPS"],
+  knowsAbout: ["Node.js", "Express.js", "React", "TypeScript", "MySQL", "MongoDB", "Payment Systems", "BBPS"],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

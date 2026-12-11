@@ -1,7 +1,7 @@
 // ─────────────────────────────────────────────────────────────
 // SINGLE SOURCE OF TRUTH for all portfolio content.
 // Everything here comes from Vivek Mishra's real resume / Naukri
-// profile (Nov 2026). Items marked [PLACEHOLDER] need real data.
+// profile (Dec 2026). Items marked [PLACEHOLDER] need real data.
 // ─────────────────────────────────────────────────────────────
 
 export const SITE = {
@@ -9,22 +9,23 @@ export const SITE = {
   firstName: "Vivek",
   title: "Full Stack Developer (MERN)",
   tagline:
-    "I build scalable fintech & SaaS products — payments, multi-tenant platforms, real-time dashboards and React Native apps.",
+    "I build REST APIs with Node.js & Express and fast UIs with React — payments, multi-tenant SaaS, KYC onboarding and React Native apps.",
   location: "Mumbai, India",
   email: "vivekmishra1209@gmail.com",
   phone: "+91 9930728882",
-  availability: "Open to Full-Stack roles · 1 month notice (negotiable)",
+  availability: "Open to Full-Stack / Node.js roles · Available from 16 Jan 2027",
   url: "https://vivek-portfolio-six-nu.vercel.app/", // ← update to your actual Vercel URL after first deploy
   resumePath: "/resume.pdf",
   photo: "/profile.jpg",
   rotatingTitles: [
     "Full Stack Developer (MERN)",
+    "Node.js · Express.js Developer",
+    "React.js · TypeScript",
     "Fintech & Payments Engineer",
-    "React · Node.js · React Native",
     "Open-Source Author (npm)",
   ],
   // short proof-points shown under the hero tagline
-  highlights: ["4.8 yrs experience", "3 live fintech & SaaS products", "npm library author", "React Native · Angular 17"],
+  highlights: ["4.8 yrs experience", "3+ yrs Node.js & Express", "3 live fintech & SaaS products", "npm library author"],
 };
 
 export const SOCIALS = [
@@ -36,22 +37,22 @@ export const SOCIALS = [
 
 export const ABOUT = {
   summary:
-    "Full Stack Developer with 4.8 years of experience building scalable, secure web applications across fintech, payments, healthcare, and CRM domains. Strong expertise in React.js, Redux, Node.js, Express, MySQL, MongoDB, React Native and TypeScript — with hands-on payment gateway integrations (BillDesk, Razorpay), BBPS workflows, multi-role authentication, and real-time dashboards. Author of react-bulk-excel-import, an open-source npm library. Working knowledge of Angular (Angular 17 via personal projects). Notice period: 1 month (negotiable).",
+    "Full Stack Developer with 4.8 years of experience, including 3+ years building REST APIs with Node.js and Express.js, and strong front-end work in React.js and TypeScript. Built live fintech and SaaS products end to end — a BBPS bill-payment platform with BillDesk & Razorpay, a multi-tenant SaaS with JWT and role-based access, and KYC merchant onboarding (MasterPe). Earlier delivered a finance web app for Mahindra Finance (BFSI), a CRM platform and React Native apps for Android & iOS. Author of react-bulk-excel-import, an open-source npm library.",
   journey: [
     {
       year: "2021",
       title: "Started the journey",
-      body: "Completed MCA and began as an intern at Patharitch, then joined Code B as a Software Engineer building React Native healthcare & survey apps.",
+      body: "Completed MCA and began as an Angular intern at Patharitech, then joined Code B as a Software Engineer — Node.js / Express / MongoDB APIs, AWS S3 image storage and React Native healthcare & survey apps.",
     },
     {
       year: "2022",
       title: "Senior Frontend Developer",
-      body: "Joined Boldsoftmation LLP — built a multi-department CRM platform (leads, invoices, follow-ups, dispatch) with React, Material UI and Redux Thunk, plus a React Native Lead Management app for Android & iOS.",
+      body: "Joined Boldsoftmation LLP — built a multi-department CRM platform (leads, invoices, follow-ups, dispatch) with React, Material UI and Redux Thunk, Node.js / Express APIs with MongoDB, and a React Native Lead Management app for Android & iOS.",
     },
     {
       year: "2024",
       title: "Enterprise fintech UIs",
-      body: "At Adecco, built high-performance UIs for the Mahindra Finance web application with React, Vite, Tailwind CSS, and Redux Saga.",
+      body: "At Adecco (client: Mahindra Finance, BFSI), built high-performance UIs for a finance web application with React, Vite, Tailwind CSS, and Redux Saga.",
     },
     {
       year: "2025",
@@ -68,22 +69,22 @@ export const ABOUT = {
 
 export const EXPERIENCE = [
   {
-    company: "Champion Software Technologies",
+    company: "Champion Software Technologies Ltd",
     role: "Full Stack Developer (MERN)",
     period: "Aug 2025 — Present",
     location: "Mumbai, India",
     logo: "/logos/champion.png",
-    tech: ["React", "Redux Toolkit", "Node.js", "Express", "MySQL", "Sequelize", "BillDesk", "Razorpay"],
+    tech: ["Node.js", "Express", "MySQL", "Sequelize", "React", "Redux Toolkit", "TypeScript", "BillDesk", "Razorpay"],
     points: [
-      "Building three production fintech & SaaS products end-to-end: a BBPS bill-payment platform, MasterPe (KYC-based merchant onboarding with Aadhaar/PAN upload and admin panel) and 360Pass, a multi-tenant society & gate-management system.",
-      "Integrated BillDesk and Razorpay gateways with complete BBPS workflows — bill fetch, validation, payment, reconciliation — with idempotent webhook handling and fault-tolerant REST APIs.",
-      "Built multi-role authentication & access control (Super Admin, Society Admin, Resident, Gatekeeper) with session-sync auto-logout on access revocation.",
-      "Developed the 360Pass front-end with a scalable page → hook → store architecture, a reusable component library, and a real-time gate-presence dashboard with live visitor tracking.",
-      "Designed a bulk Excel import system (residents, flats) with validation preview and batched ingestion — published as the open-source npm library react-bulk-excel-import.",
+      "Building three live fintech & SaaS products end to end — a BBPS bill-payment platform, MasterPe (KYC merchant onboarding) and 360Pass (society & gate-management SaaS).",
+      "Designed REST APIs and business logic in Node.js / Express.js and MySQL schemas with Sequelize for payments, merchants, societies and visitor data.",
+      "Integrated BillDesk & Razorpay across bill fetch, payment and reconciliation, with signature-verified webhooks, retry logic and duplicate-payment protection (idempotency keys, DB transactions).",
+      "Implemented JWT authentication and role-based access for 4 roles (Super Admin, Society Admin, Resident, Gatekeeper) with tenant-level data isolation; built a real-time visitor dashboard with Excel export and FCM push notifications.",
+      "Created a reusable React component library and published react-bulk-excel-import on npm, used in production.",
     ],
   },
   {
-    company: "Adecco India",
+    company: "Adecco India Pvt Ltd (Client: Mahindra Finance)",
     role: "Software Developer",
     period: "Jul 2024 — Mar 2025",
     location: "Mumbai, India",
@@ -101,29 +102,30 @@ export const EXPERIENCE = [
     period: "Aug 2022 — May 2024",
     location: "Mumbai, India",
     logo: "/logos/boldsoftmation.png",
-    tech: ["React", "Material UI", "Redux Thunk", "React Native", "REST APIs"],
+    tech: ["React", "Node.js", "Express", "MongoDB", "Material UI", "Redux Thunk", "React Native"],
     points: [
       "Designed and developed a multi-department CRM platform covering leads, invoices, follow-ups, and dispatch modules.",
+      "Built Node.js / Express.js REST APIs with MongoDB for leads, follow-ups and product creation with colour/size variants.",
       "Built responsive, reusable UI components and managed application state across modules with Redux Thunk.",
       "Built a Lead Management mobile app in React Native for Android & iOS — add, assign and track leads with follow-up reminders; handled navigation, login flow, API integration and release builds.",
     ],
   },
   {
-    company: "Code B",
+    company: "Code B Solutions Pvt Ltd",
     role: "Software Engineer",
     period: "Sep 2021 — Jun 2022",
     location: "Mumbai, India",
     logo: "/logos/codeb.png",
-    tech: ["React Native", "React", "Node.js", "Express", "MongoDB", "Angular"],
+    tech: ["Node.js", "Express", "MongoDB", "AWS S3", "React Native", "React", "Angular"],
     points: [
       "Developed cross-platform React Native apps (Android focus) for healthcare and survey products — Mito Healthcare and Survey Magic.",
       "Built and enhanced React.js web features including UI development and REST API integration.",
-      "Built APIs and fixed production issues with Node.js, Express, and MongoDB; delivered an Angular module for a client project.",
+      "Built REST APIs with Node.js, Express and MongoDB, fixed production issues and used AWS S3 for image storage; delivered feature updates for an Angular client project.",
     ],
   },
   {
-    company: "Patharitch Pvt Ltd",
-    role: "Front End Developer Intern",
+    company: "Patharitech Pvt Ltd",
+    role: "Angular Developer Intern",
     period: "Jun 2021 — Sep 2021",
     location: "Mumbai, India",
     logo: "/logos/patharitch.png",
@@ -168,6 +170,7 @@ export const SKILLS: SkillGroup[] = [
       { name: "Redux Toolkit", level: 90 },
       { name: "Redux Saga", level: 80 },
       { name: "Redux Thunk", level: 88 },
+      { name: "TanStack React Query", level: 80 },
     ],
   },
   {
@@ -176,7 +179,7 @@ export const SKILLS: SkillGroup[] = [
       { name: "Node.js", level: 85 },
       { name: "Express.js", level: 85 },
       { name: "REST API Design", level: 88 },
-      { name: "WebSockets", level: 72 },
+      { name: "JWT Auth & RBAC", level: 85 },
     ],
   },
   {
@@ -202,6 +205,7 @@ export const SKILLS: SkillGroup[] = [
       { name: "Git / GitHub / GitLab", level: 88 },
       { name: "CI/CD (GitHub Actions)", level: 75 },
       { name: "Docker", level: 70 },
+      { name: "AWS S3", level: 70 },
       { name: "Kubernetes (basics)", level: 50 },
       { name: "npm publishing", level: 85 },
     ],
@@ -211,7 +215,7 @@ export const SKILLS: SkillGroup[] = [
 export const TECH_MARQUEE = [
   "React", "TypeScript", "Node.js", "Express", "MySQL", "MongoDB", "Redux",
   "Tailwind CSS", "Sequelize", "React Native", "BillDesk", "Razorpay",
-  "Git", "Docker", "GitHub Actions", "Kubernetes", "Vite", "Material UI", "WebSockets", "REST APIs", "Angular", "Firebase",
+  "Git", "Docker", "GitHub Actions", "Kubernetes", "Vite", "Material UI", "TanStack Query", "AWS S3", "JWT", "REST APIs", "Angular", "Firebase",
 ];
 
 export const PROJECTS = [
@@ -472,6 +476,7 @@ export const SERVICES = [
 ];
 
 export const CERTIFICATIONS = [
+  { title: "Namaste React", issuer: "NamasteDev.com (Akshay Saini)", year: "2026" },
   { title: "JavaScript (Intermediate)", issuer: "HackerRank", year: "—" },
   { title: "JavaScript (Basic)", issuer: "HackerRank", year: "—" },
   { title: "Dive in and Learn React.js from Scratch", issuer: "Udemy", year: "—" },
@@ -482,7 +487,7 @@ export const CERTIFICATIONS = [
 export const EDUCATION = [
   {
     degree: "MCA — Master of Computer Applications",
-    school: "Thakur Institute of Management Studies, Career Development & Research",
+    school: "Thakur Institute of Management Studies, Career Development & Research — University of Mumbai",
     period: "2018 — 2021",
   },
   {
