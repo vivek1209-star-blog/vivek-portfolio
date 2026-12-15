@@ -15,7 +15,7 @@ const SOCIAL_ICONS: Record<string, React.ReactNode> = {
   npm: <Package size={18} />,
 };
 
-const FLOATING_TECH = ["React", "Node.js", "TypeScript", "React Native", "MongoDB", "Redux", "Angular", "MySQL"];
+const FLOATING_TECH = ["React", "Node.js", "TypeScript", "React Native", "MongoDB", "Redux", "GenAI", "MySQL"];
 const FLOAT_TOP = [2, 14, 30, 44, 60, 72, 88, 92];
 
 /** Word-by-word text reveal. */
@@ -134,7 +134,7 @@ export function Hero() {
             className="mt-8 flex flex-wrap items-center gap-4"
           >
             <Magnetic>
-              <a href={SITE.resumePath} download="Vivek_Mishra_Full_Stack_Developer.pdf">
+              <a href={SITE.resumePath} download="Vivek_Mishra_Full_Stack_Developer_Resume.pdf">
                 <Button size="lg">
                   <Download size={16} /> Download resume
                 </Button>

@@ -9,6 +9,7 @@ import { Certifications } from "@/components/sections/certifications";
 // import { Testimonials } from "@/components/sections/testimonials"; // enable when you have real quotes
 import { TechStack } from "@/components/sections/tech-stack";
 import { Stats } from "@/components/sections/stats";
+import { Recruiter } from "@/components/sections/recruiter";
 import { Contact } from "@/components/sections/contact";
 import { Footer } from "@/components/layout/footer";
 
@@ -17,6 +18,7 @@ export default function Home() {
     <main>
       <Hero />
       <Stats />
+      <Recruiter />
       <About />
       <Skills />
       <Experience />

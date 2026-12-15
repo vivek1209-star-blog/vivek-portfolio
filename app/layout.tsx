@@ -21,7 +21,8 @@ export const metadata: Metadata = {
   keywords: [
     "Vivek Mishra", "Full-Stack Developer", "MERN Developer", "Node.js Developer Mumbai", "Express.js Developer", "React Developer Mumbai",
     "React Native Developer", "Fintech Developer", "BBPS", "Payment Gateway Integration",
-    "react-bulk-excel-import",
+    "MERN Stack Developer Mumbai", "Full Stack Developer Pune", "TypeScript", "MongoDB", "MySQL", "REST API",
+    "Generative AI", "Immediate Joiner", "react-bulk-excel-import",
   ],
   authors: [{ name: SITE.name, url: SITE.url }],
   openGraph: {
@@ -53,7 +54,13 @@ const jsonLd = {
     "https://www.linkedin.com/in/vivek-mishra-19941b113",
     "https://medium.com/@mishra.vivek9612",
   ],
-  knowsAbout: ["Node.js", "Express.js", "React", "TypeScript", "MySQL", "MongoDB", "Payment Systems", "BBPS"],
+  knowsAbout: ["React.js", "Node.js", "Express.js", "TypeScript", "JavaScript", "MongoDB", "MySQL", "REST APIs", "Redux", "React Native", "Payment Gateways", "BBPS", "Docker", "AWS", "Generative AI", "Core Java"],
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "University of Mumbai" },
+    { "@type": "CollegeOrUniversity", name: "YCMOU" },
+  ],
+  worksFor: { "@type": "Organization", name: "Champion Software Technologies Ltd" },
+  seeks: { "@type": "Demand", description: "Full Stack / MERN / React.js / Node.js Developer roles in Mumbai, Pune or remote" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

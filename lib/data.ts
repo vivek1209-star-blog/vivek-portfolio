@@ -9,23 +9,26 @@ export const SITE = {
   firstName: "Vivek",
   title: "Full Stack Developer (MERN)",
   tagline:
-    "I build REST APIs with Node.js & Express and fast UIs with React — payments, multi-tenant SaaS, KYC onboarding and React Native apps.",
+    "Full Stack Developer (MERN) with 4.8 years building scalable web and mobile apps for Fintech, BFSI and SaaS — React.js, Node.js, Express.js, TypeScript, MongoDB and MySQL, with BillDesk & Razorpay payments and AI-assisted development.",
   location: "Mumbai, India",
   email: "vivekmishra1209@gmail.com",
   phone: "+91 9930728882",
-  availability: "Open to Full-Stack / Node.js roles · Available from 16 Jan 2027",
+  availability: "Open to work · Serving notice · Can join from 16 Jan 2027",
+  joiningDate: "2027-01-16",
+  preferredLocations: "Mumbai · Navi Mumbai · Thane · Pune · Remote",
   url: "https://vivek-portfolio-six-nu.vercel.app/", // ← update to your actual Vercel URL after first deploy
   resumePath: "/resume.pdf",
   photo: "/profile.jpg",
   rotatingTitles: [
     "Full Stack Developer (MERN)",
+    "React.js Developer",
     "Node.js · Express.js Developer",
-    "React.js · TypeScript",
     "Fintech & Payments Engineer",
+    "AI-Assisted Developer (GenAI)",
     "Open-Source Author (npm)",
   ],
   // short proof-points shown under the hero tagline
-  highlights: ["4.8 yrs experience", "3+ yrs Node.js & Express", "3 live fintech & SaaS products", "npm library author"],
+  highlights: ["4.8 yrs experience", "3 live fintech & SaaS products", "BillDesk & Razorpay", "Web + React Native", "Generative AI tools", "npm library author"],
 };
 
 export const SOCIALS = [
@@ -37,7 +40,7 @@ export const SOCIALS = [
 
 export const ABOUT = {
   summary:
-    "Full Stack Developer with 4.8 years of experience, including 3+ years building REST APIs with Node.js and Express.js, and strong front-end work in React.js and TypeScript. Built live fintech and SaaS products end to end — a BBPS bill-payment platform with BillDesk & Razorpay, a multi-tenant SaaS with JWT and role-based access, and KYC merchant onboarding (MasterPe). Earlier delivered a finance web app for Mahindra Finance (BFSI), a CRM platform and React Native apps for Android & iOS. Author of react-bulk-excel-import, an open-source npm library.",
+    "Full Stack Developer (MERN) with 4.8 years of experience building scalable web and mobile applications for Fintech, BFSI and SaaS — strong in React.js, Node.js, Express.js, TypeScript and JavaScript, with hands-on Angular, MySQL and MongoDB. Built live fintech and SaaS products end to end — a BBPS bill-payment platform with BillDesk & Razorpay, a multi-tenant SaaS with JWT and role-based access, and KYC merchant onboarding (MasterPe). Earlier delivered a finance web app for Mahindra Finance (BFSI), a CRM platform and React Native apps for Android & iOS. Author of react-bulk-excel-import, an open-source npm library. I use Generative AI and LLM tools (Claude Code, ChatGPT, GitHub Copilot) to ship faster, and I have a Core Java foundation from my MCA.",
   journey: [
     {
       year: "2021",
@@ -61,8 +64,8 @@ export const ABOUT = {
     },
     {
       year: "2026",
-      title: "Open source & beyond",
-      body: "Published react-bulk-excel-import on npm, earned the Learning Docker certificate, built a MERN CI/CD pipeline on Kubernetes, and keep writing about React & Node.js on Medium and LinkedIn.",
+      title: "Open source, DevOps & AI",
+      body: "Published react-bulk-excel-import on npm, earned Namaste React and Learning Docker certificates, built a MERN CI/CD pipeline on Kubernetes, and adopted AI-assisted development (Claude Code, Gemini API) at work.",
     },
   ],
 };
@@ -74,13 +77,14 @@ export const EXPERIENCE = [
     period: "Aug 2025 — Present",
     location: "Mumbai, India",
     logo: "/logos/champion.png",
-    tech: ["Node.js", "Express", "MySQL", "Sequelize", "React", "Redux Toolkit", "TypeScript", "BillDesk", "Razorpay"],
+    tech: ["React.js", "Redux Toolkit", "Node.js", "Express", "MySQL", "Sequelize", "TypeScript", "BillDesk", "Razorpay", "FCM", "Claude Code"],
     points: [
       "Building three live fintech & SaaS products end to end — a BBPS bill-payment platform, MasterPe (KYC merchant onboarding) and 360Pass (society & gate-management SaaS).",
       "Designed REST APIs and business logic in Node.js / Express.js and MySQL schemas with Sequelize for payments, merchants, societies and visitor data.",
       "Integrated BillDesk & Razorpay across bill fetch, payment and reconciliation, with signature-verified webhooks, retry logic and duplicate-payment protection (idempotency keys, DB transactions).",
       "Implemented JWT authentication and role-based access for 4 roles (Super Admin, Society Admin, Resident, Gatekeeper) with tenant-level data isolation; built a real-time visitor dashboard with Excel export and FCM push notifications.",
       "Created a reusable React component library and published react-bulk-excel-import on npm, used in production.",
+      "Used AI-assisted development (Claude Code) to speed up delivery and scoped LLM features (Gemini API) for complaint categorization and notice drafting.",
     ],
   },
   {
@@ -94,6 +98,7 @@ export const EXPERIENCE = [
       "Built responsive, high-performance UIs for a financial web application (Mahindra Finance) using React, Vite, and Tailwind CSS.",
       "Managed complex application state with Redux and Redux Saga, improving state predictability and reducing UI bugs.",
       "Reduced initial load time through Vite-based code splitting, lazy loading, and bundle optimization.",
+      "Integrated REST APIs with backend teams in Agile / Scrum sprints.",
     ],
   },
   {
@@ -200,6 +205,24 @@ export const SKILLS: SkillGroup[] = [
     ],
   },
   {
+    category: "AI & GenAI",
+    skills: [
+      { name: "AI-Assisted & Agentic Dev (Claude Code)", level: 85 },
+      { name: "GitHub Copilot / ChatGPT", level: 85 },
+      { name: "Prompt Engineering", level: 78 },
+      { name: "LLM APIs (Gemini)", level: 65 },
+    ],
+  },
+  {
+    category: "Also building on",
+    skills: [
+      { name: "Core Java (MCA)", level: 55 },
+      { name: "Spring Boot (upskilling)", level: 30 },
+      { name: "Next.js (App Router)", level: 65 },
+      { name: "Angular", level: 60 },
+    ],
+  },
+  {
     category: "Tools & Deployment",
     skills: [
       { name: "Git / GitHub / GitLab", level: 88 },
@@ -216,6 +239,7 @@ export const TECH_MARQUEE = [
   "React", "TypeScript", "Node.js", "Express", "MySQL", "MongoDB", "Redux",
   "Tailwind CSS", "Sequelize", "React Native", "BillDesk", "Razorpay",
   "Git", "Docker", "GitHub Actions", "Kubernetes", "Vite", "Material UI", "TanStack Query", "AWS S3", "JWT", "REST APIs", "Angular", "Firebase",
+  "Next.js", "Generative AI", "LLMs", "Claude Code", "GitHub Copilot", "Core Java",
 ];
 
 export const PROJECTS = [
@@ -479,8 +503,8 @@ export const CERTIFICATIONS = [
   { title: "Namaste React", issuer: "NamasteDev.com (Akshay Saini)", year: "2026", id: "D91B89D53552B37FCD4C65FA1D5" },
   { title: "Learning Docker", issuer: "LinkedIn Learning", year: "2026", id: "" },
   { title: "Node.js (Basic)", issuer: "HackerRank", year: "2025", id: "B833E9840D80" },
-  { title: "JavaScript (Intermediate)", issuer: "HackerRank", year: "—", id: "8DD2E6DC8B57" },
-  { title: "JavaScript (Basic)", issuer: "HackerRank", year: "—", id: "" },
+  { title: "JavaScript (Intermediate)", issuer: "HackerRank", year: "2024", id: "8DD2E6DC8B57" },
+  { title: "JavaScript (Basic)", issuer: "HackerRank", year: "2023", id: "" },
 ];
 
 export const EDUCATION = [
@@ -526,6 +550,7 @@ export const STATS = [
 ];
 
 export const NAV_LINKS = [
+  { label: "Hire", href: "#hire" },
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
@@ -534,3 +559,18 @@ export const NAV_LINKS = [
   { label: "Services", href: "#services" },
   { label: "Contact", href: "#contact" },
 ];
+
+// Recruiter quick view — the facts a recruiter screens for in the first 10 seconds.
+export const RECRUITER = {
+  roles: ["Full Stack Developer", "MERN Stack Developer", "React.js Developer", "Node.js Developer", "Frontend Developer"],
+  facts: [
+    { label: "Experience", value: "4.8 years (React.js since Sep 2021)" },
+    { label: "Core stack", value: "React.js · Node.js · Express.js · TypeScript · MongoDB · MySQL" },
+    { label: "Domain", value: "Fintech payments (BBPS, BillDesk, Razorpay), BFSI, multi-tenant SaaS" },
+    { label: "Also", value: "React Native · Redux · REST APIs · Docker · AWS S3 · Generative AI tools" },
+    { label: "Notice", value: "Serving notice — last working day 15 Jan 2027" },
+    { label: "Locations", value: "Mumbai · Navi Mumbai · Thane · Pune · Remote" },
+  ],
+  pitch:
+    "Vivek Mishra — Full Stack Developer (MERN), 4.8 yrs. React.js, Node.js, Express.js, TypeScript, MongoDB, MySQL. Built 3 live fintech & SaaS products incl. a BBPS bill-payment platform on BillDesk & Razorpay; previously Mahindra Finance web app. Serving notice, can join 16 Jan 2027. Mumbai / Pune / Remote. vivekmishra1209@gmail.com · +91 99307 28882",
+};
